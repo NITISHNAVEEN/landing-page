@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shungite India — Authentic Elite Shungite | Sacred Stone Wellness</title>
+  <meta name="description" content="Authentic Type-I Elite Shungite from Karelia, Russia. Certified 98.3% carbon purity. Shivalingam, Om disc, Rudra-Shila Raksha Mala, pyramid, water purification kits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Cinzel:wght@400;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    /* ─── CSS Variables ──────────────────────────────── */
+    :root {
+      --gold: #c9a227;
+      --gold-light: #e8d5a3;
+      --gold-dark: #8a6d15;
+      --black: #080808;
+      --dark: #111111;
+      --dark2: #191919;
+      --dark3: #222222;
+      --text: #aaaaaa;
+      --text-light: #888888;
+      --border: rgba(201,162,39,0.2);
+      --radius: 4px;
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* ─── Reset & Base ───────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--black);
+      color: var(--text);
+      font-family: 'Jost', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: var(--gold); text-decoration: none; }
+    ::selection { background: var(--gold); color: var(--black); }
+
+    /* ─── Scrollbar ──────────────────────────────────── */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--dark); }
+    ::-webkit-scrollbar-thumb { background: var(--gold-dark); border-radius: 2px; }
+
+    /* ─── Noise texture overlay ──────────────────────── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+      opacity: 0.04;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* ─── Typography ─────────────────────────────────── */
+    .display { font-family: 'Cinzel', serif; letter-spacing: 3px; }
+    .serif { font-family: 'Cormorant Garamond', serif; }
+    h1, h2, h3 { font-family: 'Cinzel', serif; font-weight: 600; }
+    h2 { font-size: clamp(22px, 4vw, 38px); letter-spacing: 3px; }
+
+    /* ─── Layout helpers ─────────────────────────────── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .section-label {
+      display: inline-block;
+      font-size: 10px;
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 24px;
+    }
+
+    /* ─── NAV ────────────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(8,8,8,0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      transition: var(--transition);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      padding: 0 32px;
+    }
+    .nav-logo {
+      font-family: 'Cinzel', serif;
+      font-size: 18px;
+      letter-spacing: 4px;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .nav-logo span { color: var(--gold-light); font-size: 13px; display: block; letter-spacing: 6px; font-weight: 400; }
+    .nav-links { display: flex; gap: 32px; list-style: none; }
+    .nav-links a { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--text); transition: color var(--transition); }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-actions { display: flex; gap: 12px; align-items: center; }
+    .btn-ghost {
+      font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+      border: 1px solid var(--border); color: var(--gold); padding: 8px 20px;
+      border-radius: var(--radius); cursor: pointer; background: transparent;
+      transition: all var(--transition); font-family: 'Jost', sans-serif;
+    }
+    .btn-ghost:hover { background: var(--gold); color: var(--black); border-color: var(--gold); }
+    .btn-gold {
+      font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--black); padding: 9px 22px; border-radius: var(--radius);
+      cursor: pointer; border: none; font-family: 'Jost', sans-serif;
+      font-weight: 500; transition: all var(--transition);
+    }
+    .btn-gold:hover { opacity: 0.9; transform: translateY(-1px); }
+    #user-greeting { color: var(--gold-light); font-size: 13px; letter-spacing: 1px; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
+    .hamburger span { display: block; width: 24px; height: 1px; background: var(--gold); transition: var(--transition); }
+
+    /* ─── HERO ───────────────────────────────────────── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 72px;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 70% at 70% 50%, rgba(201,162,39,0.06) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 50% at 20% 80%, rgba(201,162,39,0.04) 0%, transparent 60%),
+        linear-gradient(180deg, #0d0d0d 0%, var(--black) 100%);
+    }
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(201,162,39,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,162,39,0.04) 1px, transparent 1px);
+      background-size: 80px 80px;
+      mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.4) 0%, transparent 70%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+      padding: 80px 0;
+      animation: fadeUp 1.2s ease both;
+    }
+    .hero-eyebrow {
+      font-size: 10px;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hero-eyebrow::before { content: ''; display: inline-block; width: 40px; height: 1px; background: var(--gold); }
+    .hero-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(36px, 6vw, 72px);
+      line-height: 1.1;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .hero-title em {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      color: var(--gold);
+      font-size: 1.05em;
+    }
+    .hero-sub {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(18px, 3vw, 28px);
+      color: var(--text);
+      margin-bottom: 32px;
+      font-style: italic;
+      font-weight: 300;
+    }
+    .hero-desc { font-size: 15px; color: var(--text-light); max-width: 520px; line-height: 1.9; margin-bottom: 40px; }
+    .hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; }
+    .cta-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--black); font-family: 'Jost', sans-serif;
+      font-size: 12px; letter-spacing: 3px; text-transform: uppercase;
+      padding: 16px 36px; border-radius: var(--radius);
+      font-weight: 500; cursor: pointer; border: none;
+      transition: all var(--transition);
+    }
+    .cta-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(201,162,39,0.3); }
+    .cta-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      border: 1px solid var(--border); color: var(--gold-light);
+      font-family: 'Jost', sans-serif; font-size: 12px;
+      letter-spacing: 3px; text-transform: uppercase;
+      padding: 16px 32px; border-radius: var(--radius);
+      cursor: pointer; background: transparent;
+      transition: all var(--transition);
+    }
+    .cta-secondary:hover { border-color: var(--gold); background: rgba(201,162,39,0.05); }
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 60px;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+    }
+    .stat-num {
+      font-family: 'Cinzel', serif;
+      font-size: 28px;
+      color: var(--gold);
+      display: block;
+    }
+    .stat-label { font-size: 11px; letter-spacing: 2px; color: var(--text-light); text-transform: uppercase; }
+
+    /* ─── MARQUEE ─────────────────────────────────────── */
+    .marquee-wrap {
+      background: var(--gold);
+      padding: 12px 0;
+      overflow: hidden;
+    }
+    .marquee-track {
+      display: flex;
+      gap: 0;
+      animation: marquee 25s linear infinite;
+      white-space: nowrap;
+    }
+    .marquee-item {
+      font-family: 'Cinzel', serif;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--black);
+      padding: 0 32px;
+    }
+    .marquee-item::after { content: ' ✦ '; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ─── PRODUCTS ───────────────────────────────────── */
+    #products { padding: 120px 0; background: var(--dark); }
+    .section-header { text-align: center; margin-bottom: 72px; }
+    .section-header h2 { color: var(--gold-light); margin-bottom: 16px; }
+    .section-header p { color: var(--text-light); max-width: 560px; margin: 0 auto; font-size: 15px; }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1px;
+      background: var(--border);
+    }
+    .product-card {
+      background: var(--dark);
+      padding: 40px 36px;
+      transition: all var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .product-card::before {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      transform: scaleX(0);
+      transition: transform var(--transition);
+    }
+    .product-card:hover { background: var(--dark2); }
+    .product-card:hover::before { transform: scaleX(1); }
+    .product-icon {
+      width: 56px; height: 56px;
+      background: radial-gradient(circle, rgba(201,162,39,0.15), transparent);
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px;
+      margin-bottom: 24px;
+    }
+    .product-card h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 16px;
+      color: var(--gold-light);
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .product-card p { font-size: 14px; color: var(--text-light); line-height: 1.8; margin-bottom: 20px; }
+    .product-price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      color: var(--gold);
+      font-weight: 600;
+    }
+    .product-price sup { font-size: 16px; }
+    .product-badge {
+      display: inline-block;
+      font-size: 9px; letter-spacing: 2px; text-transform: uppercase;
+      background: rgba(201,162,39,0.1); border: 1px solid var(--border);
+      color: var(--gold); padding: 3px 10px; border-radius: 20px;
+      margin-top: 8px;
+    }
+
+    /* ─── WHY SHUNGITE ───────────────────────────────── */
+    #about { padding: 120px 0; }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .about-visual {
+      position: relative;
+      aspect-ratio: 4/5;
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .about-visual-inner {
+      position: absolute;
+      inset: 20px;
+      background: radial-gradient(circle at 60% 40%, rgba(201,162,39,0.08), transparent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 120px;
+    }
+    .about-caption {
+      position: absolute;
+      bottom: 20px; left: 20px; right: 20px;
+      background: rgba(8,8,8,0.9);
+      border-top: 1px solid var(--border);
+      padding: 16px 20px;
+    }
+    .about-caption p { font-size: 12px; color: var(--text-light); letter-spacing: 1px; }
+    .about-caption strong { color: var(--gold); }
+    .about-text h2 { color: var(--gold-light); margin-bottom: 20px; }
+    .about-text .lead {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      color: var(--text);
+      line-height: 1.6;
+      margin-bottom: 28px;
+      font-style: italic;
+    }
+    .about-text p { font-size: 14px; color: var(--text-light); line-height: 1.9; margin-bottom: 20px; }
+    .properties-list { list-style: none; margin: 28px 0; }
+    .properties-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      font-size: 14px;
+      color: var(--text);
+    }
+    .prop-icon { color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+
+    /* ─── FEATURES ───────────────────────────────────── */
+    #features { padding: 100px 0; background: var(--dark); }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+    .feature-item { text-align: center; padding: 40px 24px; }
+    .feature-num {
+      font-family: 'Cinzel', serif;
+      font-size: 48px;
+      color: rgba(201,162,39,0.2);
+      font-weight: 700;
+      display: block;
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+    .feature-item h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 14px;
+      letter-spacing: 2px;
+      color: var(--gold-light);
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .feature-item p { font-size: 13px; color: var(--text-light); line-height: 1.8; }
+
+    /* ─── CERTIFICATE / TRUST ────────────────────────── */
+    #trust { padding: 120px 0; }
+    .trust-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .cert-card {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .cert-header {
+      background: linear-gradient(135deg, var(--dark3), var(--dark2));
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .cert-seal {
+      width: 40px; height: 40px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; flex-shrink: 0;
+    }
+    .cert-header h3 { font-family: 'Cinzel', serif; font-size: 13px; letter-spacing: 2px; color: var(--gold-light); font-weight: 600; }
+    .cert-header span { font-size: 11px; color: var(--text-light); }
+    .cert-body { padding: 24px; }
+    .cert-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      font-size: 13px;
+    }
+    .cert-row:last-child { border: none; }
+    .cert-row .label { color: var(--text-light); }
+    .cert-row .value { color: var(--gold-light); font-weight: 500; }
+    .cert-row .value.gold { color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: 18px; }
+    .analysis-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    .analysis-table th {
+      background: var(--dark3);
+      color: var(--gold);
+      font-family: 'Jost', sans-serif;
+      font-weight: 500;
+      letter-spacing: 1px;
+      padding: 10px 12px;
+      text-align: left;
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+    .analysis-table td { padding: 8px 12px; color: var(--text); border-bottom: 1px solid rgba(255,255,255,0.03); }
+    .analysis-table tr:hover td { background: rgba(201,162,39,0.03); }
+    .trust-testimonials { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 48px; }
+    .testimonial {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      padding: 28px;
+      border-radius: var(--radius);
+      position: relative;
+    }
+    .testimonial::before {
+      content: '"';
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 72px;
+      color: rgba(201,162,39,0.15);
+      position: absolute;
+      top: 8px; left: 20px;
+      line-height: 1;
+    }
+    .testimonial p { font-size: 14px; color: var(--text); line-height: 1.7; margin-bottom: 20px; font-style: italic; padding-top: 16px; }
+    .testimonial-author { font-size: 12px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; }
+    .testimonial-location { font-size: 11px; color: var(--text-light); margin-top: 4px; }
+    .stars { color: var(--gold); font-size: 14px; margin-bottom: 12px; }
+
+    /* ─── PRICING ─────────────────────────────────────── */
+    #pricing { padding: 120px 0; background: var(--dark); }
+    .pricing-intro { text-align: center; margin-bottom: 64px; }
+    .pricing-intro h2 { color: var(--gold-light); margin-bottom: 16px; }
+    .pricing-intro p { color: var(--text-light); font-size: 15px; max-width: 520px; margin: 0 auto; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+    .price-card {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: all var(--transition);
+    }
+    .price-card:hover { border-color: var(--gold); transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+    .price-card.featured { border-color: var(--gold); position: relative; }
+    .price-card.featured::before {
+      content: 'POPULAR';
+      position: absolute;
+      top: 16px; right: -28px;
+      background: var(--gold);
+      color: var(--black);
+      font-size: 9px;
+      letter-spacing: 2px;
+      padding: 4px 36px;
+      transform: rotate(45deg);
+      font-weight: 600;
+    }
+    .price-card-inner { padding: 32px 28px; }
+    .price-card h3 { font-family: 'Cinzel', serif; font-size: 15px; color: var(--gold-light); letter-spacing: 2px; margin-bottom: 8px; }
+    .price-card .desc { font-size: 13px; color: var(--text-light); margin-bottom: 24px; line-height: 1.6; }
+    .price-amount {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 42px;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+    .price-amount small { font-size: 18px; }
+    .price-features { list-style: none; margin-bottom: 28px; }
+    .price-features li {
+      font-size: 13px;
+      color: var(--text);
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      display: flex;
+      gap: 8px;
+    }
+    .price-features li::before { content: '✓'; color: var(--gold); flex-shrink: 0; }
+    .price-cta {
+      width: 100%;
+      padding: 14px;
+      text-align: center;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: all var(--transition);
+      font-family: 'Jost', sans-serif;
+      font-weight: 500;
+    }
+    .price-cta.outline {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--gold);
+    }
+    .price-cta.outline:hover { background: rgba(201,162,39,0.08); border-color: var(--gold); }
+    .price-cta.solid {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border: none;
+      color: var(--black);
+    }
+    .price-cta.solid:hover { opacity: 0.9; }
+    .pricing-note {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--text-light);
+    }
+    .pricing-note strong { color: var(--gold); }
+
+    /* ─── ENQUIRY ─────────────────────────────────────── */
+    #enquiry { padding: 120px 0; }
+    .enquiry-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .enquiry-left h2 { color: var(--gold-light); margin-bottom: 20px; }
+    .enquiry-left p { color: var(--text-light); font-size: 14px; line-height: 1.9; margin-bottom: 28px; }
+    .enquiry-features { list-style: none; }
+    .enquiry-features li {
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+      color: var(--text);
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+    .enquiry-features li span { color: var(--gold); flex-shrink: 0; }
+    .enquiry-form {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 48px 40px;
+    }
+    .form-group { margin-bottom: 20px; }
+    .form-group label {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: var(--dark);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 12px 16px;
+      border-radius: var(--radius);
+      font-size: 14px;
+      font-family: 'Jost', sans-serif;
+      outline: none;
+      transition: border-color var(--transition);
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--gold); }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+    .form-group select option { background: var(--dark); }
+    .form-submit {
+      width: 100%;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border: none;
+      color: var(--black);
+      padding: 16px;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-family: 'Jost', sans-serif;
+      font-weight: 600;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: all var(--transition);
+      margin-top: 8px;
+    }
+    .form-submit:hover { opacity: 0.9; transform: translateY(-1px); }
+    .form-msg { font-size: 13px; text-align: center; margin-top: 12px; min-height: 20px; }
+    .form-msg.success { color: #4ade80; }
+    .form-msg.error { color: #f87171; }
+
+    /* ─── FOOTER ──────────────────────────────────────── */
+    footer {
+      background: var(--dark);
+      border-top: 1px solid var(--border);
+      padding: 64px 0 32px;
+    }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; margin-bottom: 48px; }
+    .footer-brand .logo { font-family: 'Cinzel', serif; font-size: 20px; letter-spacing: 4px; color: var(--gold); margin-bottom: 12px; }
+    .footer-brand p { font-size: 13px; color: var(--text-light); line-height: 1.8; max-width: 280px; }
+    .footer-col h4 { font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 3px; color: var(--gold); margin-bottom: 20px; text-transform: uppercase; }
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 10px; }
+    .footer-col a { font-size: 13px; color: var(--text-light); transition: color var(--transition); }
+    .footer-col a:hover { color: var(--gold); }
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .footer-bottom p { font-size: 12px; color: var(--text-light); }
+    .footer-bottom a { color: var(--gold); }
+
+    /* ─── AUTH MODAL ──────────────────────────────────── */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      backdrop-filter: blur(8px);
+      z-index: 9998;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--dark2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      width: 100%;
+      max-width: 460px;
+      max-height: 90vh;
+      overflow-y: auto;
+      animation: slideUp 0.3s ease;
+    }
+    .modal-header {
+      padding: 28px 32px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .modal-header h2 { font-size: 18px; letter-spacing: 3px; color: var(--gold-light); font-weight: 600; }
+    .modal-close {
+      background: none; border: none; color: var(--text-light);
+      font-size: 24px; cursor: pointer; line-height: 1;
+      transition: color var(--transition);
+    }
+    .modal-close:hover { color: var(--gold); }
+    .modal-body { padding: 28px 32px; }
+    .modal-tabs { display: flex; gap: 0; margin-bottom: 28px; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+    .modal-tab {
+      flex: 1; padding: 10px; text-align: center; cursor: pointer;
+      font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--text-light); background: transparent; border: none;
+      transition: all var(--transition); font-family: 'Jost', sans-serif;
+    }
+    .modal-tab.active { background: var(--gold); color: var(--black); font-weight: 500; }
+    .modal-form { display: none; }
+    .modal-form.active { display: block; }
+    .modal-form .form-group { margin-bottom: 16px; }
+    .modal-form .form-group label { font-size: 10px; letter-spacing: 2px; color: var(--gold); }
+    .modal-form .form-group input {
+      width: 100%; background: var(--dark); border: 1px solid var(--border);
+      color: var(--text); padding: 12px 14px; border-radius: var(--radius);
+      font-size: 14px; font-family: 'Jost', sans-serif; outline: none;
+      transition: border-color var(--transition);
+    }
+    .modal-form .form-group input:focus { border-color: var(--gold); }
+    .modal-submit {
+      width: 100%; padding: 14px; margin-top: 4px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border: none; color: var(--black); font-size: 12px;
+      letter-spacing: 3px; text-transform: uppercase;
+      font-family: 'Jost', sans-serif; font-weight: 600;
+      border-radius: var(--radius); cursor: pointer;
+      transition: all var(--transition);
+    }
+    .modal-submit:hover { opacity: 0.9; }
+    .modal-msg { font-size: 13px; text-align: center; margin-top: 12px; min-height: 18px; }
+    .modal-msg.error { color: #f87171; }
+    .modal-msg.success { color: #4ade80; }
+    .modal-footer { padding: 16px 32px 24px; }
+    .delete-account-link {
+      display: block; text-align: center; font-size: 11px; letter-spacing: 1px;
+      color: #666; cursor: pointer; margin-top: 16px; text-decoration: underline;
+      border: none; background: none; font-family: 'Jost', sans-serif; width: 100%;
+    }
+    .delete-account-link:hover { color: #f87171; }
+
+    /* Account panel (when logged in) */
+    .account-panel { padding: 24px 32px; }
+    .account-panel h3 { font-family: 'Cinzel', serif; color: var(--gold-light); font-size: 15px; letter-spacing: 2px; margin-bottom: 20px; }
+    .account-panel p { font-size: 14px; color: var(--text); margin-bottom: 8px; }
+    .account-panel p strong { color: var(--gold-light); }
+    .account-actions { margin-top: 24px; display: flex; flex-direction: column; gap: 10px; }
+    .btn-logout {
+      padding: 12px; border: 1px solid var(--border); color: var(--gold);
+      background: transparent; font-size: 11px; letter-spacing: 2px;
+      text-transform: uppercase; font-family: 'Jost', sans-serif;
+      border-radius: var(--radius); cursor: pointer; transition: all var(--transition);
+    }
+    .btn-logout:hover { background: rgba(201,162,39,0.08); }
+    .btn-delete {
+      padding: 12px; border: 1px solid rgba(248,113,113,0.2); color: #f87171;
+      background: transparent; font-size: 11px; letter-spacing: 2px;
+      text-transform: uppercase; font-family: 'Jost', sans-serif;
+      border-radius: var(--radius); cursor: pointer; transition: all var(--transition);
+    }
+    .btn-delete:hover { background: rgba(248,113,113,0.08); }
+
+    /* ─── Toast ───────────────────────────────────────── */
+    .toast {
+      position: fixed;
+      bottom: 32px; left: 50%; transform: translateX(-50%) translateY(100px);
+      background: var(--dark2); border: 1px solid var(--border);
+      color: var(--gold-light); font-size: 13px; letter-spacing: 1px;
+      padding: 14px 28px; border-radius: var(--radius); z-index: 99999;
+      transition: transform 0.4s ease, opacity 0.4s ease;
+      opacity: 0;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+    .toast.success { border-color: rgba(74,222,128,0.4); color: #4ade80; }
+    .toast.error { border-color: rgba(248,113,113,0.4); color: #f87171; }
+
+    /* ─── Animations ──────────────────────────────────── */
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+    .fade-in {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── Mobile ──────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .about-grid, .enquiry-wrap, .trust-grid { grid-template-columns: 1fr; }
+      .features-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .trust-testimonials { grid-template-columns: 1fr; }
+      .hero-stats { flex-wrap: wrap; gap: 24px; }
+      .about-visual { aspect-ratio: auto; min-height: 280px; }
+      .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+    }
+    @media (max-width: 600px) {
+      .nav-inner { padding: 0 20px; }
+      .hero-ctas { flex-direction: column; }
+      .modal { margin: 0; border-radius: 0; max-height: 100vh; }
+      .enquiry-form { padding: 28px 20px; }
+      .pricing-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ─── Mobile nav ──────────────────────────────────── */
+    .mobile-nav {
+      position: fixed;
+      top: 72px; left: 0; right: 0;
+      background: rgba(8,8,8,0.98);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 32px;
+      z-index: 999;
+      transform: translateY(-120%);
+      transition: transform var(--transition);
+    }
+    .mobile-nav.open { transform: translateY(0); }
+    .mobile-nav a {
+      display: block; font-size: 14px; letter-spacing: 3px;
+      text-transform: uppercase; color: var(--text); padding: 14px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .mobile-nav a:hover { color: var(--gold); }
+    .product-image {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+    }
+        .product-image-2 {
+      width: auto;
+      height: 100%;
+      object-fit: cover;
+      border-radius: var(--radius);
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ──────────────────────────────────────────────────────────────── -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      Shungite India
+      <span>Ancient Stone · Modern Wellness</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#products">Products</a></li>
+      <li><a href="#about">About Shungite</a></li>
+      <li><a href="#trust">Certifications</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#enquiry">Enquiry</a></li>
+    </ul>
+    <div class="nav-actions">
+      <span id="user-greeting" style="display:none"></span>
+      <button class="btn-ghost" id="btn-login" onclick="openAuth()">Login</button>
+      <button class="btn-gold" id="btn-account" style="display:none" onclick="openAuth()">My Account</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu" onclick="toggleMobileNav()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobile-nav">
+  <a href="#products" onclick="closeMobileNav()">Products</a>
+  <a href="#about" onclick="closeMobileNav()">About Shungite</a>
+  <a href="#trust" onclick="closeMobileNav()">Certifications</a>
+  <a href="#pricing" onclick="closeMobileNav()">Pricing</a>
+  <a href="#enquiry" onclick="closeMobileNav()">Enquiry</a>
+</div>
+
+<!-- ── HERO ──────────────────────────────────────────────────────────────── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Certified Elite Shungite from Karelia, Russia</div>
+      <h1 class="hero-title">
+        The Stone of <em>Purity</em><br>& Protection
+      </h1>
+      <p class="hero-sub">Type-I Shungite · 98.3% Carbon · Sacred Wellness</p>
+      <p class="hero-desc">
+        Authentic shungite crafted into sacred forms — Shivalingam, Om symbol, Rudra-Shila Raksha Mala, pyramid, and water purification kits. Each piece verified by the Karelian Scientific Center of the Russian Academy of Sciences.
+      </p>
+      <div class="hero-ctas">
+        <button class="cta-primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+          Explore Products →
+        </button>
+        <button class="cta-secondary" onclick="openAuth()">
+          Get Catalogue by Email
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <span class="stat-num">98.3%</span>
+          <span class="stat-label">Carbon Purity</span>
+        </div>
+        <div>
+          <span class="stat-num">2B+</span>
+          <span class="stat-label">Years Old</span>
+        </div>
+        <div>
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Certified Authentic</span>
+        </div>
+        <div>
+          <span class="stat-num">Pan-India</span>
+          <span class="stat-label">Delivery</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MARQUEE ────────────────────────────────────────────────────────────── -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item">Authentic Type-I Elite Shungite</span>
+    <span class="marquee-item">98.3% Carbon Purity</span>
+    <span class="marquee-item">Certified by Russian Academy of Sciences</span>
+    <span class="marquee-item">Sacred Stone Wellness</span>
+    <span class="marquee-item">EMF Protection</span>
+    <span class="marquee-item">Water Purification</span>
+    <span class="marquee-item">Spiritual Enhancement</span>
+    <span class="marquee-item">Pan-India Shipping</span>
+    <span class="marquee-item">Authentic Type-I Elite Shungite</span>
+    <span class="marquee-item">98.3% Carbon Purity</span>
+    <span class="marquee-item">Certified by Russian Academy of Sciences</span>
+    <span class="marquee-item">Sacred Stone Wellness</span>
+    <span class="marquee-item">EMF Protection</span>
+    <span class="marquee-item">Water Purification</span>
+    <span class="marquee-item">Spiritual Enhancement</span>
+    <span class="marquee-item">Pan-India Shipping</span>
+  </div>
+</div>
+
+<!-- ── PRODUCTS ───────────────────────────────────────────────────────────── -->
+<section id="products">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Our Collection</div>
+      <h2>Sacred Shungite Products</h2>
+      <p>Each item is handcrafted from authentic Type-I Elite Shungite — the highest grade with over 98% carbon content — sourced exclusively from the Republic of Karelia, Russia.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card fade-in">
+        <img src="images/shivalingam.png" alt="Kali Yuga Lingam" class="product-image">
+        <h3>Kali Yuga Lingam</h3>
+        <p>Hand-carved black shungite on an ornate brass yoni base. Features the sacred Tripundra (three lines) symbol. A powerful puja centrepiece that combines spiritual energy with shungite's unique properties.</p>
+        <div class="product-price"><sup>₹</sup>3,499</div>
+        <div class="product-badge">Most Sacred</div>
+      </div>
+      <div class="product-card fade-in">
+        <img src="images/omdisc.png" alt="Kali Yuga Lingam" class="product-image">
+        <h3>Kavach Shield — OM</h3>
+        <p>Polished circular shungite disc with a deep gold-inlaid Om (ॐ) symbol. The juxtaposition of ancient stone and sacred script creates a powerful meditation focus for your altar or study.</p>
+        <div class="product-price"><sup>₹</sup>1,499</div>
+        <div class="product-badge">Meditation Essential</div>
+      </div>
+      <div class="product-card fade-in">
+        <img src="images/rudra.jpg" alt="Kali Yuga Lingam" class="product-image">
+        <h3>Rudra-Shila Raksha Mala</h3>
+        <p>Matte and gloss shungite beads with a genuine Rudraksha seed centrepiece. Worn for energetic protection, spiritual grounding, and daily wellness. Elastic fit, one size.</p>
+        <div class="product-price"><sup>₹</sup>1499</div>
+        <div class="product-badge">Daily Wear</div>
+      </div>
+      <div class="product-card fade-in">
+        <img src="images/pyramid.png" alt="Vastu Dosh Pyramid" class="product-image">
+        <h3>Vastu Dosh Pyramid</h3>
+        <p>Precision-cut polished Vastu Dosh Pyramid on a solid copper base. Used for EMF harmonization, energy field balancing, and as a powerful addition to any sacred space or home office.</p>
+        <div class="product-price"><sup>₹</sup>2,199</div>
+        <div class="product-badge">EMF Protection</div>
+      </div>
+      <div class="product-card fade-in">
+        <img src="images/waterkit.png" alt="Vastu Dosh Pyramid" class="product-image">
+        <h3>Amrit Jal Shuddhi Set</h3>
+        <p>200g of raw Elite Shungite chips in a glass jug for water purification. Shungite naturally filters and energizes drinking water. Complete with usage guide and authenticity certificate.</p>
+        <div class="product-price"><sup>₹</sup>1,999</div>
+        <div class="product-badge">Health & Wellness</div>
+      </div>
+      <div class="product-card fade-in">
+        <img src="images/trishul-shield.png" alt="Shungite Om Disc" class="product-image">
+        <h3>Trishul Shield</h3>
+        <p>An oversized 8cm diameter Trishul disc — the same gold-inlaid design as our classic, scaled up for a home shrine, living room focal point, or as a meaningful gift.</p>
+        <div class="product-price"><sup>₹</sup>1,499</div>
+        <div class="product-badge">Statement Piece</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT SHUNGITE ──────────────────────────────────────────────────────── -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual fade-in">
+        <img src="images/stone.png" alt="Shungite Om Disc" class="product-image-2">
+        <div class="about-caption">
+          <p>Sample from the village of Shunga, Republic of Karelia, Russia<br>
+          <strong>Carbon content: 98.3% · Mohs Hardness: 2–4.5</strong></p>
+        </div>
+      </div>
+      <div class="about-text fade-in">
+        <div class="section-label">Why Shungite</div>
+        <h2>A Stone Two Billion Years in the Making</h2>
+        <p class="lead">Found only in one place on Earth — the shores of Lake Onega in Karelia, Russia — shungite is unlike any other mineral known to science.</p>
+        <p>Composed primarily of carbon in a unique fullerene-like molecular structure, Type-I Elite Shungite (our grade) contains over 98% carbon by mass. This extraordinary composition gives it properties no other stone possesses.</p>
+        <ul class="properties-list">
+          <li><span class="prop-icon">⚡</span>Electrically conductive — unlike any other natural stone</li>
+          <li><span class="prop-icon">🛡️</span>EMF absorption — widely used near electronic devices</li>
+          <li><span class="prop-icon">💧</span>Water purification — removes bacteria, chlorine, heavy metals</li>
+          <li><span class="prop-icon">🧘</span>Energetic grounding — revered in Vedic & spiritual traditions</li>
+          <li><span class="prop-icon">🔬</span>Fullerene carbon structure — subject of ongoing scientific research</li>
+        </ul>
+        <p>In Hindu tradition, its deep black lustre and energetic properties make it a natural vessel for sacred forms — Shivalingam most powerfully, as black stone has always been associated with Lord Shiva.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURES ────────────────────────────────────────────────────────────── -->
+<section id="features">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">What Makes Us Different</div>
+      <h2>Our Commitment to Authenticity</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-item fade-in">
+        <span class="feature-num">01</span>
+        <h3>Direct Sourcing</h3>
+        <p>We source exclusively from certified mines near the village of Shunga, Republic of Karelia — the only place on Earth where Type-I Elite Shungite with 98%+ carbon is found.</p>
+      </div>
+      <div class="feature-item fade-in">
+        <span class="feature-num">02</span>
+        <h3>Verified Analysis</h3>
+        <p>Every batch is analysed by the Analytical Center of the Institute of Geology, Karelian Scientific Center of the Russian Academy of Sciences using QCA and XRF methods.</p>
+      </div>
+      <div class="feature-item fade-in">
+        <span class="feature-num">03</span>
+        <h3>Russian Certified</h3>
+        <p>Our products hold current Certificates of Conformity from the PromTechStandard voluntary certification system, valid through July 2028 (Nos. 81787 & 81789).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUST / CERTIFICATIONS ─────────────────────────────────────────────── -->
+<section id="trust">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Certifications & Trust</div>
+      <h2>Backed by Science. Certified by Russia.</h2>
+      <p>We are the only Indian supplier to hold current Russian Federation Certificates of Conformity for Elite Shungite products.</p>
+    </div>
+    <div class="trust-grid">
+      <!-- Certificate 1 -->
+      <div class="cert-card fade-in">
+        <div class="cert-header">
+          <div class="cert-seal">🏛️</div>
+          <div>
+            <h3>Certificate of Conformity</h3>
+            <span>Decorative Shungite Jewellery — Reg. No. 81789</span>
+          </div>
+        </div>
+        <div class="cert-body">
+          <div class="cert-row"><span class="label">Issuing Body</span><span class="value">PromTechStandard, Russian Federation</span></div>
+          <div class="cert-row"><span class="label">Product</span><span class="value">Decorative shungite jewellery (serial)</span></div>
+          <div class="cert-row"><span class="label">Manufacturer</span><span class="value">LLC Kompaniya Italiya, Petrozavodsk</span></div>
+          <div class="cert-row"><span class="label">Valid Until</span><span class="value" style="color:#4ade80">29 July 2028</span></div>
+          <div class="cert-row"><span class="label">Standard</span><span class="value">TU 08.12.12-001-77444003-2025</span></div>
+        </div>
+      </div>
+      <!-- Certificate 2 -->
+      <div class="cert-card fade-in">
+        <div class="cert-header">
+          <div class="cert-seal">🏛️</div>
+          <div>
+            <h3>Certificate of Conformity</h3>
+            <span>Cut Shungite Products — Reg. No. 81787</span>
+          </div>
+        </div>
+        <div class="cert-body">
+          <div class="cert-row"><span class="label">Issuing Body</span><span class="value">PromTechStandard, Russian Federation</span></div>
+          <div class="cert-row"><span class="label">Product</span><span class="value">Decorative cut shungite items (serial)</span></div>
+          <div class="cert-row"><span class="label">Manufacturer</span><span class="value">LLC Kompaniya Italiya, Petrozavodsk</span></div>
+          <div class="cert-row"><span class="label">Valid Until</span><span class="value" style="color:#4ade80">29 July 2028</span></div>
+          <div class="cert-row"><span class="label">Standard</span><span class="value">TU 08.12.12-001-77444003-2025</span></div>
+        </div>
+      </div>
+      <!-- QCA Analysis -->
+      <div class="cert-card fade-in" style="grid-column: 1 / -1;">
+        <div class="cert-header">
+          <div class="cert-seal">🔬</div>
+          <div>
+            <h3>Quantitative Chemical & XRF Analysis</h3>
+            <span>Institute of Geology, Karelian Scientific Center · Russian Academy of Sciences · Minutes No. 5, April 17, 2019</span>
+          </div>
+        </div>
+        <div class="cert-body">
+          <div style="display:grid; grid-template-columns: auto 1fr; gap: 24px; align-items: start;">
+            <div>
+              <div class="cert-row" style="padding: 16px 0;">
+                <span class="label">Carbon Content</span>
+                <span class="value gold">98.3%</span>
+              </div>
+              <div class="cert-row"><span class="label">Color</span><span class="value">Black</span></div>
+              <div class="cert-row"><span class="label">Luster</span><span class="value">Diamond-like &amp; Metallic</span></div>
+              <div class="cert-row"><span class="label">Mohs Hardness</span><span class="value">2–4.5</span></div>
+              <div class="cert-row"><span class="label">Electrical Conductivity</span><span class="value">4762 Sim/m</span></div>
+              <div class="cert-row"><span class="label">Sampling Location</span><span class="value">Village of Shunga, Karelia</span></div>
+            </div>
+            <div>
+              <table class="analysis-table">
+                <thead>
+                  <tr><th>Compound</th><th>m/m%</th><th>Element</th><th>m/m%</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>C (Carbon)</td><td style="color:var(--gold)">98.30</td><td>Si</td><td>0.195</td></tr>
+                  <tr><td>SiO₂</td><td>0.416</td><td>S</td><td>1.199</td></tr>
+                  <tr><td>S</td><td>0.199</td><td>Fe</td><td>0.135</td></tr>
+                  <tr><td>Fe₂O₃</td><td>0.194</td><td>Na</td><td>0.138</td></tr>
+                  <tr><td>Na₂O</td><td>0.185</td><td>Mg</td><td>0.099</td></tr>
+                  <tr><td>MgO</td><td>0.165</td><td>V</td><td>0.064</td></tr>
+                  <tr><td>Al₂O₃</td><td>0.096</td><td>Al</td><td>0.051</td></tr>
+                  <tr><td>NiO</td><td>0.074</td><td>Ni</td><td>0.058</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Testimonials -->
+      <div class="trust-testimonials">
+        <div class="testimonial fade-in">
+          <div class="stars">★★★★★</div>
+          <p>The Shivalingam I received is absolutely breathtaking. The weight, the lustre, the energy — I can feel the difference during my morning puja. Authenticity certificate gave me full confidence.</p>
+          <div class="testimonial-author">Priya Sharma</div>
+          <div class="testimonial-location">Delhi, India</div>
+        </div>
+        <div class="testimonial fade-in">
+          <div class="stars">★★★★★</div>
+          <p>I've been searching for genuine shungite water stones for years. Finally found a supplier with real certificates, not just claims. The water tastes different — cleaner, lighter somehow.</p>
+          <div class="testimonial-author">Rajesh Nair</div>
+          <div class="testimonial-location">Bangalore, India</div>
+        </div>
+        <div class="testimonial fade-in">
+          <div class="stars">★★★★★</div>
+          <p>Gifted the pyramid to my husband for his home office. He swears by it for focus and says his headaches near the laptop have reduced. Whether or not it's the shungite, he loves it!</p>
+          <div class="testimonial-author">Meena Iyer</div>
+          <div class="testimonial-location">Chennai, India</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRICING ──────────────────────────────────────────────────────────────── -->
+<section id="pricing">
+  <div class="container">
+    <div class="pricing-intro fade-in">
+      <div class="section-label">Pricing</div>
+      <h2>Transparent, Fair Pricing</h2>
+      <p>All prices include GST. No hidden charges. Sign up and we'll email you our full catalogue with current stock availability.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card fade-in">
+        <div class="price-card-inner">
+          <h3>Rudra-Shila Raksha Mala</h3>
+          <p class="desc">Shungite beads with genuine Rudraksha centre bead. Daily wear protection.</p>
+          <div class="price-amount"><small>₹</small>1499</div>
+          <ul class="price-features">
+            <li>Elastic fit — one size</li>
+            <li>Matte + gloss shungite beads</li>
+            <li>Genuine Rudraksha seed</li>
+            <li>Authenticity card included</li>
+          </ul>
+          <button class="price-cta outline" onclick="openAuth()">Enquire by Email</button>
+        </div>
+      </div>
+      <div class="price-card fade-in">
+        <div class="price-card-inner">
+          <h3>Kavach Shield — OM</h3>
+          <p class="desc">Polished shungite with gold-inlaid Om. Meditation and altar essential.</p>
+          <div class="price-amount"><small>₹</small>1,499</div>
+          <ul class="price-features">
+            <li>~5cm diameter (standard)</li>
+            <li>Deep gold inlay Om symbol</li>
+            <li>Gift box packaging</li>
+            <li>Certificate of authenticity</li>
+          </ul>
+          <button class="price-cta outline" onclick="openAuth()">Enquire by Email</button>
+        </div>
+      </div>
+      <div class="price-card featured fade-in">
+        <div class="price-card-inner">
+          <h3>Shivalingam</h3>
+          <p class="desc">Sacred black shungite on ornate brass yoni base. Most spiritually significant.</p>
+          <div class="price-amount"><small>₹</small>3,499</div>
+          <ul class="price-features">
+            <li>Hand-carved from solid shungite</li>
+            <li>Ornate brass yoni base</li>
+            <li>Tripundra marking</li>
+            <li>Full authenticity + QCA certificate</li>
+            <li>Velvet gift box</li>
+          </ul>
+          <button class="price-cta solid" onclick="openAuth()">Enquire by Email</button>
+        </div>
+      </div>
+      <div class="price-card fade-in">
+        <div class="price-card-inner">
+          <h3>Water Kit</h3>
+          <p class="desc">Elite shungite chips for water purification. Natural filtration, ancient wisdom.</p>
+          <div class="price-amount"><small>₹</small>1,999</div>
+          <ul class="price-features">
+            <li>200g raw Elite shungite</li>
+            <li>Glass jug included</li>
+            <li>Usage & care guide</li>
+            <li>Lasts 6–12 months</li>
+          </ul>
+          <button class="price-cta outline" onclick="openAuth()">Enquire by Email</button>
+        </div>
+      </div>
+      <div class="price-card fade-in">
+        <div class="price-card-inner">
+          <h3>Vastu Dosh Pyramid</h3>
+          <p class="desc">Polished pyramid on copper base. EMF protection for home and office.</p>
+          <div class="price-amount"><small>₹</small>2,199</div>
+          <ul class="price-features">
+            <li>Polished shungite faces</li>
+            <li>Solid copper base</li>
+            <li>~8cm base width</li>
+            <li>Certificate of authenticity</li>
+            <li>Gift-ready packaging</li>
+          </ul>
+          <button class="price-cta outline" onclick="openAuth()">Enquire by Email</button>
+        </div>
+      </div>
+    </div>
+    <p class="pricing-note fade-in">
+      Shipping: <strong>₹80</strong> for orders below ₹1,500 · <strong>FREE</strong> for orders ₹1,500 and above · Pan-India delivery in 4–7 working days.
+      <br>Orders cannot be placed on this website. Please <a href="#enquiry" style="color:var(--gold)">send an enquiry</a> or sign up to receive our catalogue by email.
+    </p>
+  </div>
+</section>
+
+<!-- ── ENQUIRY ─────────────────────────────────────────────────────────────── -->
+<section id="enquiry">
+  <div class="container">
+    <div class="enquiry-wrap">
+      <div class="enquiry-left fade-in">
+        <div class="section-label">Get in Touch</div>
+        <h2>Ready to Experience Authentic Shungite?</h2>
+        <p>We don't process orders online. Instead, we believe in personal consultation — understanding your needs, recommending the right product, and ensuring you receive exactly what you're looking for.</p>
+        <ul class="enquiry-features">
+          <li><span>📧</span>Receive our full product catalogue by email</li>
+          <li><span>🎯</span>Personal product recommendations</li>
+          <li><span>📋</span>Bulk & wholesale enquiries welcome</li>
+          <li><span>🎁</span>Gift packaging and custom requirements</li>
+          <li><span>📄</span>Original certificates available on request</li>
+          <li><span>⚡</span>24-hour response guarantee</li>
+        </ul>
+      </div>
+      <div class="fade-in">
+        <form class="enquiry-form" id="enquiry-form" onsubmit="submitEnquiry(event)">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" name="name" placeholder="Full name" required>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="+91 99999 99999">
+          </div>
+          <div class="form-group">
+            <label>Product of Interest</label>
+            <select name="product">
+              <option value="">Select a product...</option>
+              <option>Kali Yuga Lingam — ₹3,499</option>
+              <option>Kavach Shield — OM — ₹1,499</option>
+              <option>Rudra-Shila Raksha Mala — ₹1499</option>
+              <option>Vastu Dosh Pyramid — ₹2,199</option>
+              <option>Amrit Jal Shuddhi Set — ₹1,999</option>
+              <option>Om Disc Large — ₹1,499</option>
+              <option>Bulk / Wholesale Enquiry</option>
+              <option>Not sure — need recommendation</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Your Message</label>
+            <textarea name="message" placeholder="Tell us what you're looking for, quantities, any specific requirements..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Enquiry →</button>
+          <p class="form-msg" id="enquiry-msg"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ──────────────────────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">☰ Shungite India</div>
+        <p>Authentic Type-I Elite Shungite from Karelia, Russia. Spiritually crafted, scientifically verified, personally delivered across India.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#products">Shivalingam</a></li>
+          <li><a href="#products">Om Disc</a></li>
+          <li><a href="#products">Rudra-Shila Raksha Mala</a></li>
+          <li><a href="#products">Pyramid</a></li>
+          <li><a href="#products">Water Kit</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#about">About Shungite</a></li>
+          <li><a href="#trust">Certifications</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#enquiry">Enquiry</a></li>
+          <li><a href="#" onclick="openAuth()">My Account</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Shungite India. All rights reserved. Products cannot be ordered online — enquiry only.</p>
+      <p>Certified authentic · <a href="#trust">View certificates</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ── AUTH MODAL ──────────────────────────────────────────────────────────── -->
+<div class="modal-overlay" id="auth-modal" onclick="closeAuthOnOverlay(event)">
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="modal-header">
+      <h2 id="modal-title">Account</h2>
+      <button class="modal-close" onclick="closeAuth()" aria-label="Close">×</button>
+    </div>
+    <!-- Auth forms (shown when logged out) -->
+    <div id="auth-forms">
+      <div class="modal-body">
+        <div class="modal-tabs">
+          <button class="modal-tab active" onclick="switchTab('login')">Sign In</button>
+          <button class="modal-tab" onclick="switchTab('signup')">Create Account</button>
+        </div>
+        <!-- Login -->
+        <div class="modal-form active" id="form-login">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="login-email" placeholder="your@email.com" autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="login-password" placeholder="Your password" autocomplete="current-password">
+          </div>
+          <button class="modal-submit" onclick="doLogin()">Sign In →</button>
+          <p class="modal-msg" id="login-msg"></p>
+        </div>
+        <!-- Signup -->
+        <div class="modal-form" id="form-signup">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="signup-name" placeholder="Your name" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="signup-email" placeholder="your@email.com" autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label>Phone (optional)</label>
+            <input type="tel" id="signup-phone" placeholder="+91 99999 99999">
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="signup-password" placeholder="At least 6 characters" autocomplete="new-password">
+          </div>
+          <button class="modal-submit" onclick="doSignup()">Create Account →</button>
+          <p class="modal-msg" id="signup-msg"></p>
+          <p style="font-size:11px; color:var(--text-light); text-align:center; margin-top:12px;">By signing up you agree to receive product emails. Unsubscribe anytime.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Account panel (shown when logged in) -->
+    <div id="account-panel" style="display:none">
+      <div class="account-panel">
+        <h3>My Account</h3>
+        <p><strong>Name:</strong> <span id="acct-name"></span></p>
+        <p><strong>Email:</strong> <span id="acct-email"></span></p>
+        <p id="catalogue-status" style="font-size:13px; color:var(--text-light); margin-top:8px;"></p>
+        <div class="account-actions">
+          <button class="btn-logout" onclick="doLogout()">Sign Out</button>
+          <button class="btn-delete" onclick="showDeleteConfirm()">Delete My Account Permanently</button>
+        </div>
+      </div>
+    </div>
+    <!-- Delete confirm -->
+    <div id="delete-confirm" style="display:none; padding:24px 32px;">
+      <p style="color:#f87171; font-size:14px; margin-bottom:16px; line-height:1.7;">⚠️ This will permanently delete your account and all your data. This action cannot be undone.</p>
+      <div class="form-group">
+        <label style="color:#f87171; font-size:10px; letter-spacing:2px;">Confirm Your Password</label>
+        <input type="password" id="delete-password" placeholder="Enter password to confirm">
+      </div>
+      <button class="btn-delete" style="width:100%; padding:14px; margin-top:8px;" onclick="doDeleteAccount()">Yes, Delete My Account</button>
+      <button class="btn-ghost" style="width:100%; margin-top:8px;" onclick="cancelDelete()">Cancel</button>
+      <p class="modal-msg" id="delete-msg"></p>
+    </div>
+  </div>
+</div>
+
+<!-- ── TOAST ───────────────────────────────────────────────────────────────── -->
+<div class="toast" id="toast"></div>
+
+<!-- ── JS ─────────────────────────────────────────────────────────────────── -->
+<script>
+  // ── State ──────────────────────────────────────────────────────────────────
+  const API = ''; // empty = same origin
+  let token = localStorage.getItem('sng_token');
+  let currentUser = null;
+  let catalogueTimer = null;
+  let pageStartTime = Date.now();
+
+  // ── Init ───────────────────────────────────────────────────────────────────
+  document.addEventListener('DOMContentLoaded', () => {
+    initAuth();
+    initScrollAnimations();
+    if (token) startCatalogueTimer();
+
+    // Exit intent
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden' && currentUser) {
+        triggerExitEmail();
+      }
+    });
+  });
+
+  // ── Auth ───────────────────────────────────────────────────────────────────
+  async function initAuth() {
+    if (!token) return;
+    try {
+      const res = await fetch(API + '/api/me', { headers: { Authorization: 'Bearer ' + token } });
+      if (!res.ok) throw new Error();
+      currentUser = await res.json();
+      updateNavForUser();
+    } catch {
+      token = null;
+      localStorage.removeItem('sng_token');
+    }
+  }
+
+  function updateNavForUser() {
+    if (currentUser) {
+      document.getElementById('user-greeting').textContent = 'Hi, ' + currentUser.name.split(' ')[0];
+      document.getElementById('user-greeting').style.display = 'block';
+      document.getElementById('btn-login').style.display = 'none';
+      document.getElementById('btn-account').style.display = 'block';
+    } else {
+      document.getElementById('user-greeting').style.display = 'none';
+      document.getElementById('btn-login').style.display = 'block';
+      document.getElementById('btn-account').style.display = 'none';
+    }
+  }
+
+  async function doSignup() {
+    const name = document.getElementById('signup-name').value.trim();
+    const email = document.getElementById('signup-email').value.trim();
+    const phone = document.getElementById('signup-phone').value.trim();
+    const password = document.getElementById('signup-password').value;
+    const msg = document.getElementById('signup-msg');
+
+    if (!name || !email || !password) { setMsg(msg, 'Please fill all required fields.', 'error'); return; }
+
+    msg.textContent = 'Creating your account…'; msg.className = 'modal-msg';
+    try {
+      const res = await fetch(API + '/api/signup', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, phone, password })
+      });
+      const data = await res.json();
+      if (!res.ok) { setMsg(msg, data.error, 'error'); return; }
+
+      token = data.token;
+      currentUser = data.user;
+      localStorage.setItem('sng_token', token);
+      updateNavForUser();
+      showAccountPanel();
+      showToast('Welcome to Shungite India! Check your email 🪨', 'success');
+      startCatalogueTimer();
+    } catch { setMsg(msg, 'Connection error. Please try again.', 'error'); }
+  }
+
+  async function doLogin() {
+    const email = document.getElementById('login-email').value.trim();
+    const password = document.getElementById('login-password').value;
+    const msg = document.getElementById('login-msg');
+
+    if (!email || !password) { setMsg(msg, 'Email and password required.', 'error'); return; }
+
+    msg.textContent = 'Signing in…'; msg.className = 'modal-msg';
+    try {
+      const res = await fetch(API + '/api/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password })
+      });
+      const data = await res.json();
+      if (!res.ok) { setMsg(msg, data.error, 'error'); return; }
+
+      token = data.token;
+      currentUser = data.user;
+      localStorage.setItem('sng_token', token);
+      updateNavForUser();
+      showAccountPanel();
+      showToast('Welcome back, ' + currentUser.name.split(' ')[0] + '!', 'success');
+      if (!currentUser.catalogueSent) startCatalogueTimer();
+    } catch { setMsg(msg, 'Connection error. Please try again.', 'error'); }
+  }
+
+  async function doLogout() {
+    try {
+      await fetch(API + '/api/logout', {
+        method: 'POST',
+        headers: { Authorization: 'Bearer ' + token }
+      });
+    } catch {}
+    token = null;
+    currentUser = null;
+    localStorage.removeItem('sng_token');
+    clearTimeout(catalogueTimer);
+    updateNavForUser();
+    closeAuth();
+    showToast('You have been signed out.', '');
+  }
+
+  function showDeleteConfirm() {
+    document.getElementById('account-panel').style.display = 'none';
+    document.getElementById('delete-confirm').style.display = 'block';
+  }
+  function cancelDelete() {
+    document.getElementById('delete-confirm').style.display = 'none';
+    document.getElementById('account-panel').style.display = 'block';
+  }
+
+  async function doDeleteAccount() {
+    const password = document.getElementById('delete-password').value;
+    const msg = document.getElementById('delete-msg');
+    if (!password) { setMsg(msg, 'Password required.', 'error'); return; }
+
+    msg.textContent = 'Deleting…'; msg.className = 'modal-msg';
+    try {
+      const res = await fetch(API + '/api/account', {
+        method: 'DELETE',
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + token },
+        body: JSON.stringify({ password })
+      });
+      const data = await res.json();
+      if (!res.ok) { setMsg(msg, data.error, 'error'); return; }
+
+      token = null; currentUser = null;
+      localStorage.removeItem('sng_token');
+      clearTimeout(catalogueTimer);
+      updateNavForUser();
+      closeAuth();
+      showToast('Your account has been permanently deleted.', 'error');
+    } catch { setMsg(msg, 'Error. Please try again.', 'error'); }
+  }
+
+  // ── Catalogue trigger (2 min on page) ─────────────────────────────────────
+  function startCatalogueTimer() {
+    clearTimeout(catalogueTimer);
+    catalogueTimer = setTimeout(async () => {
+      if (!token || !currentUser) return;
+      try {
+        const res = await fetch(API + '/api/send-catalogue', {
+          method: 'POST',
+          headers: { Authorization: 'Bearer ' + token }
+        });
+        if (res.ok) {
+          currentUser.catalogueSent = true;
+          showToast('📧 We just sent your product catalogue — check your inbox!', 'success');
+        }
+      } catch {}
+    }, 2 * 60 * 1000); // 2 minutes
+  }
+
+  // ── Exit email trigger ─────────────────────────────────────────────────────
+  let exitEmailSent = false;
+  function triggerExitEmail() {
+    if (!token || !currentUser || exitEmailSent) return;
+    exitEmailSent = true;
+    // Use sendBeacon for reliability on page hide
+    const data = JSON.stringify({});
+    if (navigator.sendBeacon) {
+      const blob = new Blob([data], { type: 'application/json' });
+      // sendBeacon can't set Authorization header — use fetch with keepalive
+    }
+    fetch(API + '/api/logout', {
+      method: 'POST',
+      headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
+      keepalive: true
+    }).catch(() => {});
+  }
+
+  // ── Enquiry form ───────────────────────────────────────────────────────────
+  async function submitEnquiry(e) {
+    e.preventDefault();
+    const form = e.target;
+    const msg = document.getElementById('enquiry-msg');
+    const data = Object.fromEntries(new FormData(form));
+
+    if (!data.name || !data.email) { setMsg(msg, 'Name and email are required.', 'error'); return; }
+
+    msg.textContent = 'Sending…'; msg.className = 'form-msg';
+
+    // Since this is a frontend-only form (no dedicated server endpoint for general enquiry),
+    // we open mailto as fallback. You can add a /api/enquiry endpoint in production.
+    const subject = encodeURIComponent(`Enquiry from ${data.name} — ${data.product || 'General'}`);
+    const body = encodeURIComponent(
+      `Name: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone || 'N/A'}\nProduct: ${data.product || 'N/A'}\n\nMessage:\n${data.message || 'No message.'}`
+    );
+    window.open(`mailto:info@shungiteindia.com?subject=${subject}&body=${body}`);
+
+    setMsg(msg, '✓ Your email client has been opened with your enquiry pre-filled. Please send it to complete your request.', 'success');
+    form.reset();
+  }
+
+  // ── Modal helpers ──────────────────────────────────────────────────────────
+  function openAuth() {
+    const modal = document.getElementById('auth-modal');
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    if (currentUser) showAccountPanel();
+    else showAuthForms();
+  }
+  function closeAuth() {
+    document.getElementById('auth-modal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function closeAuthOnOverlay(e) {
+    if (e.target === document.getElementById('auth-modal')) closeAuth();
+  }
+  function showAuthForms() {
+    document.getElementById('auth-forms').style.display = 'block';
+    document.getElementById('account-panel').style.display = 'none';
+    document.getElementById('delete-confirm').style.display = 'none';
+    document.getElementById('modal-title').textContent = 'My Account';
+  }
+  function showAccountPanel() {
+    document.getElementById('auth-forms').style.display = 'none';
+    document.getElementById('account-panel').style.display = 'block';
+    document.getElementById('delete-confirm').style.display = 'none';
+    document.getElementById('modal-title').textContent = 'My Account';
+    document.getElementById('acct-name').textContent = currentUser.name;
+    document.getElementById('acct-email').textContent = currentUser.email;
+    document.getElementById('catalogue-status').textContent =
+      currentUser.catalogueSent
+        ? '✓ Product catalogue has been sent to your email.'
+        : '⏳ Stay on the page for a couple of minutes to receive the full catalogue.';
+  }
+  function switchTab(tab) {
+    document.querySelectorAll('.modal-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.modal-form').forEach(f => f.classList.remove('active'));
+    document.querySelector(`.modal-tab:${tab === 'login' ? 'first-child' : 'last-child'}`).classList.add('active');
+    document.getElementById('form-' + tab).classList.add('active');
+  }
+
+  // ── Toast ──────────────────────────────────────────────────────────────────
+  function showToast(msg, type) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.className = 'toast show ' + (type || '');
+    setTimeout(() => { t.classList.remove('show'); }, 4000);
+  }
+
+  // ── Msg helper ─────────────────────────────────────────────────────────────
+  function setMsg(el, text, type) {
+    el.textContent = text;
+    el.className = (el.classList.contains('form-msg') ? 'form-msg ' : 'modal-msg ') + type;
+  }
+
+  // ── Nav ────────────────────────────────────────────────────────────────────
+  function toggleMobileNav() {
+    document.getElementById('mobile-nav').classList.toggle('open');
+  }
+  function closeMobileNav() {
+    document.getElementById('mobile-nav').classList.remove('open');
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAuth(); });
+
+  // Navbar shrink on scroll
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    if (window.scrollY > 80) nav.style.borderBottomColor = 'rgba(201,162,39,0.3)';
+    else nav.style.borderBottomColor = '';
+  });
+
+  // ── Scroll animations ──────────────────────────────────────────────────────
+  function initScrollAnimations() {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  }
+</script>
+</body>
+</html>
