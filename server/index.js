@@ -13,6 +13,8 @@ const PORT = process.env.PORT || 3000;
 // ── Middleware ────────────────────────────────────────────────────────────────
 app.use(express.json());
 app.use(express.static(path.join(__dirname, '../public')));
+// Serve Vercel Speed Insights module
+app.use('/_vercel/speed-insights', express.static(path.join(__dirname, '../node_modules/@vercel/speed-insights/dist')));
 
 // Simple rate limiter without external package
 const rateLimitMap = new Map();

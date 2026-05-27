@@ -394,7 +394,7 @@
     }
     .feature-item p { font-size: 13px; color: var(--text-light); line-height: 1.8; }
 
-    /* ─── CERTIFICATE / TRUST ────────────────────────── */
+    /* ─── CERTIFICATE / TRUST ───��────────────────────── */
     #trust { padding: 120px 0; }
     .trust-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
     .cert-card {
@@ -827,6 +827,12 @@
       border: 1px solid var(--border);
     }
   </style>
+  
+  <!-- Vercel Speed Insights -->
+  <script type="module">
+    import { injectSpeedInsights } from '/_vercel/speed-insights/index.mjs';
+    injectSpeedInsights();
+  </script>
 </head>
 <body>
 
@@ -1421,7 +1427,7 @@
   let catalogueTimer = null;
   let pageStartTime = Date.now();
 
-  // ── Init ───────────────────────────────────────────────────────────────────
+  // ── Init ───���───────────────────────────────────────────────────────────────
   document.addEventListener('DOMContentLoaded', () => {
     initAuth();
     initScrollAnimations();
